@@ -1990,5 +1990,171 @@
         "badge": null
       }
     ]
+  },
+  {
+    "week": "2026-W48",
+    "published": "2026-11-23",
+    "entries": [
+      {
+        "position": 1,
+        "vegetableId": "brussels-sprouts",
+        "lastWeek": 4,
+        "weeksOnChart": 15,
+        "peak": 1,
+        "badge": "climber"
+      },
+      {
+        "position": 2,
+        "vegetableId": "carrot",
+        "lastWeek": 3,
+        "weeksOnChart": 15,
+        "peak": 2,
+        "badge": "climber"
+      },
+      {
+        "position": 3,
+        "vegetableId": "kale",
+        "lastWeek": 6,
+        "weeksOnChart": 15,
+        "peak": 3,
+        "badge": "climber"
+      },
+      {
+        "position": 4,
+        "vegetableId": "parsnip",
+        "lastWeek": 7,
+        "weeksOnChart": 15,
+        "peak": 4,
+        "badge": "climber"
+      },
+      {
+        "position": 5,
+        "vegetableId": "leek",
+        "lastWeek": 12,
+        "weeksOnChart": 15,
+        "peak": 5,
+        "badge": "climber"
+      },
+      {
+        "position": 6,
+        "vegetableId": "cabbage",
+        "lastWeek": 5,
+        "weeksOnChart": 15,
+        "peak": 5,
+        "badge": null
+      },
+      {
+        "position": 7,
+        "vegetableId": "potato",
+        "lastWeek": 8,
+        "weeksOnChart": 15,
+        "peak": 7,
+        "badge": "climber"
+      },
+      {
+        "position": 8,
+        "vegetableId": "swede",
+        "lastWeek": 16,
+        "weeksOnChart": 15,
+        "peak": 8,
+        "badge": "climber"
+      },
+      {
+        "position": 9,
+        "vegetableId": "aubergine",
+        "lastWeek": 9,
+        "weeksOnChart": 15,
+        "peak": 9,
+        "badge": null
+      },
+      {
+        "position": 10,
+        "vegetableId": "bell-pepper",
+        "lastWeek": 10,
+        "weeksOnChart": 15,
+        "peak": 10,
+        "badge": null
+      },
+      {
+        "position": 11,
+        "vegetableId": "sweet-potato",
+        "lastWeek": 11,
+        "weeksOnChart": 15,
+        "peak": 11,
+        "badge": null
+      },
+      {
+        "position": 12,
+        "vegetableId": "cauliflower",
+        "lastWeek": 1,
+        "weeksOnChart": 15,
+        "peak": 1,
+        "badge": null
+      },
+      {
+        "position": 13,
+        "vegetableId": "spinach",
+        "lastWeek": 15,
+        "weeksOnChart": 15,
+        "peak": 7,
+        "badge": "climber"
+      },
+      {
+        "position": 14,
+        "vegetableId": "cucumber",
+        "lastWeek": 17,
+        "weeksOnChart": 15,
+        "peak": 4,
+        "badge": "climber"
+      },
+      {
+        "position": 15,
+        "vegetableId": "broad-beans",
+        "lastWeek": 18,
+        "weeksOnChart": 15,
+        "peak": 1,
+        "badge": "climber"
+      },
+      {
+        "position": 16,
+        "vegetableId": "broccoli",
+        "lastWeek": 13,
+        "weeksOnChart": 15,
+        "peak": 1,
+        "badge": null
+      },
+      {
+        "position": 17,
+        "vegetableId": "courgette",
+        "lastWeek": 14,
+        "weeksOnChart": 15,
+        "peak": 3,
+        "badge": null
+      },
+      {
+        "position": 18,
+        "vegetableId": "peas",
+        "lastWeek": 19,
+        "weeksOnChart": 15,
+        "peak": 5,
+        "badge": "climber"
+      },
+      {
+        "position": 19,
+        "vegetableId": "runner-beans",
+        "lastWeek": 20,
+        "weeksOnChart": 15,
+        "peak": 4,
+        "badge": "climber"
+      },
+      {
+        "position": 20,
+        "vegetableId": "tomato",
+        "lastWeek": 2,
+        "weeksOnChart": 15,
+        "peak": 2,
+        "badge": null
+      }
+    ]
   }
 ]
